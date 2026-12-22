@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:7c3aed,100:22d3ee&height=210&section=header&text=Hi%2C%20I%27m%20nian&fontSize=52&fontColor=ffffff&animation=fadeIn&desc=Building%20DocEngine&descSize=20&descAlignY=72" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:7c3aed,100:22d3ee&height=230&section=header&text=Hi%2C%20I%27m%20nian&fontSize=52&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Building%20DocEngine&descSize=20&descAlignY=58" />
 </p>
 
 <p align="center">
@@ -49,7 +49,6 @@
 
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=Sepsinian&show_icons=true&theme=tokyonight&hide_border=true" height="170" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Sepsinian&layout=compact&theme=tokyonight&hide_border=true" height="170" />
 </p>
 
 <p align="center">
