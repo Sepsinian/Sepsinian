@@ -3,17 +3,17 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&pause=1600&color=C6A15B&center=true&vCenter=true&width=640&lines=Building+DocEngine;Document+engines;TypeScript+%C2%B7+Vue" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&pause=1600&color=E0A85C&center=true&vCenter=true&width=640&lines=Building+DocEngine;Document+engines;TypeScript+%C2%B7+Vue" alt="typing" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Sepsinian&label=PROFILE&color=C6A15B&style=flat-square" />
-  <img src="https://img.shields.io/github/followers/Sepsinian?style=flat-square&color=C6A15B&labelColor=12151B&label=Followers" />
+  <img src="https://komarev.com/ghpvc/?username=Sepsinian&label=PROFILE&color=E0A85C&style=flat-square" />
+  <img src="https://img.shields.io/github/followers/Sepsinian?style=flat-square&color=E0A85C&labelColor=221A14&label=Followers" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/Sepsinian/docengine"><img src="https://img.shields.io/badge/DocEngine-C6A15B?style=flat-square&labelColor=0B0D10&logo=readthedocs&logoColor=0B0D10" /></a>
-  <a href="https://github.com/Sepsinian/zhishu"><img src="https://img.shields.io/badge/zhishu-C6A15B?style=flat-square&labelColor=0B0D10&logo=github&logoColor=0B0D10" /></a>
+  <a href="https://github.com/Sepsinian/docengine"><img src="https://img.shields.io/badge/DocEngine-E0A85C?style=flat-square&labelColor=16110D&logo=readthedocs&logoColor=16110D" /></a>
+  <a href="https://github.com/Sepsinian/zhishu"><img src="https://img.shields.io/badge/zhishu-E0A85C?style=flat-square&labelColor=16110D&logo=github&logoColor=16110D" /></a>
 </p>
 
 ## About
@@ -47,11 +47,11 @@ Currently focused on **DocEngine**, with **zhishu** as a companion workspace.
 ## Activity
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=Sepsinian&show_icons=true&hide_border=true&bg_color=0B0D10&title_color=C6A15B&icon_color=C6A15B&text_color=E8E2D6&ring_color=C6A15B" height="170" />
+  <img src="https://github-stats-extended.vercel.app/api?username=Sepsinian&show_icons=true&hide_border=true&bg_color=16110D&title_color=E0A85C&icon_color=E0A85C&text_color=F0E4D4&ring_color=E0A85C" height="170" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Sepsinian&hide_border=true&background=0B0D10&stroke=2A2F38&ring=C6A15B&fire=C6A15B&currStreakLabel=C6A15B&sideLabels=E8E2D6&currStreakNum=F3EDE2&sideNums=F3EDE2&dates=9A9388" />
+  <img src="https://streak-stats.demolab.com?user=Sepsinian&hide_border=true&background=16110D&stroke=3A2F26&ring=E0A85C&fire=E0A85C&currStreakLabel=E0A85C&sideLabels=F0E4D4&currStreakNum=F7EFE4&sideNums=F7EFE4&dates=B5A394" />
 </p>
 
 <details>
