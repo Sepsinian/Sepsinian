@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="248" viewBox="0 0 920 248" role="img" aria-label="nian">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0D10"/>
+      <stop offset="55%" stop-color="#12151B"/>
+      <stop offset="100%" stop-color="#0E1116"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C6A15B" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#F0D7A2" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#C6A15B" stop-opacity="0"/>
+      <animate attributeName="x1" values="-1;1" dur="7.5s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;2" dur="7.5s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="hairline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C6A15B" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#C6A15B"/>
+      <stop offset="100%" stop-color="#C6A15B" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="920" height="248" rx="18" fill="url(#bg)"/>
+  <rect x="1" y="1" width="918" height="246" rx="17" fill="none" stroke="#2A2F38"/>
+  <g fill="#C6A15B" opacity="0.07">
+    <circle cx="70" cy="46" r="1.4"/><circle cx="110" cy="46" r="1.4"/><circle cx="150" cy="46" r="1.4"/>
+    <circle cx="770" cy="202" r="1.4"/><circle cx="810" cy="202" r="1.4"/><circle cx="850" cy="202" r="1.4"/>
+  </g>
+  <text x="460" y="78" text-anchor="middle" fill="#C6A15B" font-family="Georgia, 'Times New Roman', serif" font-size="13" letter-spacing="6">PROFILE</text>
+  <text x="460" y="138" text-anchor="middle" fill="#F3EDE2" font-family="Georgia, 'Times New Roman', serif" font-size="54" letter-spacing="8">NIAN</text>
+  <rect x="310" y="158" width="300" height="1.5" fill="url(#hairline)"/>
+  <rect x="310" y="158" width="300" height="1.5" fill="url(#shine)"/>
+  <text x="460" y="192" text-anchor="middle" fill="#C6A15B" font-family="Georgia, 'Times New Roman', serif" font-size="16" letter-spacing="2.4">Building DocEngine</text>
+  <text x="460" y="220" text-anchor="middle" fill="#9A9388" font-family="Georgia, 'Times New Roman', serif" font-size="12" letter-spacing="1.6">TypeScript  ·  Vue  ·  Document engines</text>
+</svg>
