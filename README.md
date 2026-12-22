@@ -1,67 +1,69 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:7c3aed,100:22d3ee&height=230&section=header&text=Hi%2C%20I%27m%20nian&fontSize=52&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Building%20DocEngine&descSize=20&descAlignY=58" />
+  <img src="assets/header.svg" alt="nian" width="920" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=640&lines=Hi%2C+I%27m+nian;Building+DocEngine;TypeScript+%C2%B7+Vue+%C2%B7+Document+engines;Welcome+to+my+GitHub" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&pause=1600&color=C6A15B&center=true&vCenter=true&width=640&lines=Building+DocEngine;Document+engines;TypeScript+%C2%B7+Vue" alt="typing" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Sepsinian&label=Profile%20views&color=7c3aed&style=for-the-badge" />
-  <img src="https://img.shields.io/github/followers/Sepsinian?style=for-the-badge&color=22d3ee&label=Followers" />
+  <img src="https://komarev.com/ghpvc/?username=Sepsinian&label=PROFILE&color=C6A15B&style=flat-square" />
+  <img src="https://img.shields.io/github/followers/Sepsinian?style=flat-square&color=C6A15B&labelColor=12151B&label=Followers" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/Sepsinian"><img src="https://img.shields.io/badge/GitHub-Sepsinian-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://github.com/Sepsinian/docengine"><img src="https://img.shields.io/badge/DocEngine-7c3aed?style=for-the-badge&logo=readthedocs&logoColor=white" /></a>
-  <a href="https://github.com/Sepsinian/zhishu"><img src="https://img.shields.io/badge/zhishu-0ea5e9?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://github.com/Sepsinian/docengine"><img src="https://img.shields.io/badge/DocEngine-C6A15B?style=flat-square&labelColor=0B0D10&logo=readthedocs&logoColor=0B0D10" /></a>
+  <a href="https://github.com/Sepsinian/zhishu"><img src="https://img.shields.io/badge/zhishu-C6A15B?style=flat-square&labelColor=0B0D10&logo=github&logoColor=0B0D10" /></a>
 </p>
 
-## About me
+## About
 
-- 👋 I’m **nian** (`Sepsinian`)
-- 🛠️ Currently building **DocEngine**, a self-developed document engine
-- 📚 Also working on **zhishu**
-- 💬 Open to interesting document, editor, and frontend rendering work
+I am **nian**. I build document engines, editors, and frontend rendering systems.
 
-## Tech Stack
+Currently focused on **DocEngine**, with **zhishu** as a companion workspace.
+
+<details>
+<summary>More about this profile</summary>
+
+- Handle: `Sepsinian`
+- Focus: TypeScript, Vue, document engines
+- Open to document, editor, and rendering work
+
+</details>
+
+## Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,vue,html,css,nodejs,git,vscode,markdown,vite&perline=10" />
+  <img src="https://skillicons.dev/icons?i=ts,js,vue,html,css,nodejs,git,vscode&theme=dark" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vue-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-</p>
+## Work
 
-## Featured projects
-
-| Project | What it is |
+| Project | Focus |
 | --- | --- |
-| [docengine](https://github.com/Sepsinian/docengine) | Self-developed document engine, still being polished |
+| [docengine](https://github.com/Sepsinian/docengine) | Self-developed document engine |
 | [zhishu](https://github.com/Sepsinian/zhishu) | 临时智枢仓库 |
 
-## GitHub Stats
+## Activity
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=Sepsinian&show_icons=true&theme=tokyonight&hide_border=true" height="170" />
+  <img src="https://github-stats-extended.vercel.app/api?username=Sepsinian&show_icons=true&hide_border=true&bg_color=0B0D10&title_color=C6A15B&icon_color=C6A15B&text_color=E8E2D6&ring_color=C6A15B" height="170" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Sepsinian&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=Sepsinian&hide_border=true&background=0B0D10&stroke=2A2F38&ring=C6A15B&fire=C6A15B&currStreakLabel=C6A15B&sideLabels=E8E2D6&currStreakNum=F3EDE2&sideNums=F3EDE2&dates=9A9388" />
 </p>
 
-## Trophies
+<details>
+<summary>Trophies</summary>
 
 <p align="center">
   <img src="https://icon.mzrdev.com/trophy?username=Sepsinian&theme=dark&column=4" />
 </p>
 
-## Contribution Snake
+</details>
+
+## Contributions
 
 <p align="center">
   <picture>
@@ -71,5 +73,5 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:7c3aed,100:0f172a&height=120&section=footer" />
+  <img src="assets/footer.svg" alt="nian" width="920" />
 </p>
